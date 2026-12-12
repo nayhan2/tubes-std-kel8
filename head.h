@@ -6,7 +6,7 @@ using namespace std;
 // Konstanta
 const int Max_Menu = 5;
 const int JUMLAH_NAMA = 50;
-const int MAKS_PORSI = 5;  
+const int MAKS_PORSI = 5;
 
 // ADT
 struct Topping {
@@ -73,7 +73,7 @@ struct Level {
     int maksPorsi;
     int jatahUndo;
     int skorLulus;
-    int modeCek; 
+    int modeCek;
 };
 
 struct Pengacak {
@@ -95,9 +95,9 @@ const string MENU_TOPPING[Max_Menu] = {"Pepperoni", "Jamur", "Sosis", "Keju", "P
 const string NAMA_PELANGGAN[JUMLAH_NAMA] = {
     "Adi", "Agus", "Aisyah", "Andi", "Haziq", "Bintang", "Ayu", "Asep",
     "Bayu", "Budi", "Cahya", "Citra", "Dani", "Dewi", "Dimas", "Dinda",
-    "Eka", "Fajar", "Farhan", "Fitri", "Galih", "Gita", "Hana", "Hendra",
+    "Eka", "Fajar", "Farhan", "Siska", "Galih", "Gita", "Hana", "Hendra",
     "Indah", "Nihat", "Joko", "Kevin", "Laras", "Lina", "Maya", "Mega",
-    "Nadia", "Nanda", "Feyed", "Putra", "Putri", "Rani", "Reza", "Rizky",
+    "Nadia", "Nanda", "Feyed", "Putra", "Putri", "Edi", "Reza", "Rizky",
     "Sari", "Sinta", "Tari", "Taufik", "Tika", "Vina", "Wahyu", "Wulan",
     "Yoga", "Yusuf"};
 
@@ -142,7 +142,7 @@ bool deleteRiwayat(ListRiwayat &L, int sesiKe);
 void tampilBarisRiwayat(adrRiwayat P);
 void tampilRiwayat(ListRiwayat L);
 void tampilRiwayatKoki(ListRiwayat L, string namaKoki);
-int menuAkhirSesi(ListRiwayat &L);  
+int menuAkhirSesi(ListRiwayat &L);
 
 // Helper function
 int bacaAngka(string pesan, int minimal, int maksimal);
