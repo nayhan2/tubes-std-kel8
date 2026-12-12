@@ -93,12 +93,12 @@ struct ListRiwayat {
 
 const string MENU_TOPPING[Max_Menu] = {"Pepperoni", "Jamur", "Sosis", "Keju", "Paprika"};
 const string NAMA_PELANGGAN[JUMLAH_NAMA] = {
-    "Adi", "Agus", "Aisyah", "Andi", "Haziq", "Bintang", "Ayu", "Asep",
-    "Bayu", "Budi", "Cahya", "Citra", "Dani", "Dewi", "Dimas", "Dinda",
+    "Adit", "Agus", "Aisyah", "Andi", "Haziq", "Bintang", "Ayu", "Asep",
+    "Bayu", "Budi", "Cahya", "Citra", "Dani", "Dewi", "Dimas", "Dhiya",
     "Eka", "Fajar", "Farhan", "Siska", "Galih", "Gita", "Hana", "Hendra",
     "Indah", "Nihat", "Joko", "Kevin", "Laras", "Lina", "Maya", "Mega",
-    "Nadia", "Nanda", "Feyed", "Putra", "Putri", "Edi", "Reza", "Rizky",
-    "Sari", "Sinta", "Tari", "Taufik", "Tika", "Vina", "Wahyu", "Wulan",
+    "Nadia", "Nayhan", "Feyed", "Putra", "Putri", "Edi", "Reza", "Rizky",
+    "Sari", "Sabina", "Tari", "Taufik", "Tika", "Vina", "Wahyu", "Wulan",
     "Yoga", "Yusuf"};
 
 const Level DAFTAR_LEVEL[3] = {
