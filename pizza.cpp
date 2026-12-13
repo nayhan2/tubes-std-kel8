@@ -209,7 +209,72 @@ void createListRiwayat(ListRiwayat &L) {
     L.first = nullptr;
 }
 
+void insertRiwayat(ListRiwayat &L, Riwayat data) {
+    adrRiwayat P = new elmRiwayat;
+    P->info = data;
+    P->next = nullptr;
 
+    if (L.first == nullptr) {
+        L.first = P;
+    } else {
+        adrRiwayat Q = L.first;
+        while (Q->next != nullptr) {
+            Q = Q->next;
+        }
+        Q->next = P;
+    }
+}
+
+adrRiwayat searchRiwayat(ListRiwayat L, int sesiKe) {
+    adrRiwayat P = L.first;
+    while (P != nullptr && P->info.sesiKe != sesiKe) {
+        P = P->next;
+    }
+    return P;
+}
+
+void tampilBarisRiwayat(adrRiwayat P) {
+    cout << "  Sesi #" << P->info.sesiKe
+         << " | Koki: " << P->info.namaKoki
+         << " | Mode: " << P->info.namaLevel
+         << " | Dilayani: " << P->info.dilayani << "/" << P->info.totalPelanggan
+         << " | Skor: " << P->info.rataSkor << "%";
+    cout << " | Kepuasan: ";
+    tampilRataBintang(P->info.totalBintang, P->info.dilayani);
+    cout << " | Status: " << P->info.status << "\n";
+}
+
+void tampilRiwayat(ListRiwayat L) {
+    cout << "\n- - - - - RIWAYAT PERMAINAN - - - - -\n";
+    if (L.first == nullptr) {
+        cout << "  Belum ada riwayat permainan.\n";
+        return;
+    }
+    adrRiwayat P = L.first;
+    while (P != nullptr) {
+        tampilBarisRiwayat(P);
+        P = P->next;
+    }
+}
+
+bool deleteRiwayat(ListRiwayat &L, int sesiKe) {
+    adrRiwayat P = L.first;
+    adrRiwayat prec = NULL;
+    while (P != NULL && P->info.sesiKe != sesiKe) {
+        prec = P;
+        P = P->next;
+    }
+    if (P == NULL) {
+        return false;
+    }
+    if (prec == NULL) {
+        L.first = P->next;
+    } else {
+        prec->next = P->next;
+    }
+    delete P;
+    return true;
+}
 
 void tampilRiwayatKoki(ListRiwayat L, string namaKoki) {
     cout << "\n- - - - - RIWAYAT KOKI " << namaKoki << " - - - - -\n";
