@@ -101,6 +101,6 @@ pizza.exe        # Windows
 
 | Nama | NIM |
 |---|---|
-| (isi nama anggota 1) | (isi NIM) |
-| (isi nama anggota 2) | (isi NIM) |
-| (isi nama anggota 3) | (isi NIM) |
+| Dhiyaa Lathifah Mahmudah | 103052500064 |
+| Sabina Aprilia Ichsani Putri | 103052500053 |
+| Fatin Nayhan | 103052500103 |
